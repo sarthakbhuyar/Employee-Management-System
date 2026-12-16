@@ -1,0 +1,6 @@
+{
+  "name": "PeopleCore EMS",
+  "description": "Enterprise Employee Management System with role-based access control, department directory, attendance tracking, and payroll ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
